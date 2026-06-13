@@ -1,0 +1,10 @@
+server = "bouncer.example.com:6667"
+username = "johndoe"
+password = "hunter2"
+
+highlights = ["johndoe", "john-doe"]
+
+# Command run on highlight — receives the message as its first argument.
+# Must be executable inside the container (curl is available).
+# Example: POST to a ntfy/Gotify topic, or a custom webhook.
+command = "/etc/noticeme/notify.sh"

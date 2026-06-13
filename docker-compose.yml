@@ -1,0 +1,7 @@
+services:
+  noticeme:
+    image: ghcr.io/unclamped/noticeme-docker:latest
+    container_name: noticeme
+    restart: unless-stopped
+    volumes:
+      - ./config:/etc/noticeme
