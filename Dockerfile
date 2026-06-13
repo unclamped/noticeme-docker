@@ -5,7 +5,7 @@ ARG NOTICEME_REF=main
 
 RUN apk add --no-cache git
 
-RUN git clone --depth 1 --branch "${NOTICEME_REF}" "${NOTICEME_REPO}" /src
+RUN git clone --branch "${NOTICEME_REF}" "${NOTICEME_REPO}" /src
 
 WORKDIR /src
 
